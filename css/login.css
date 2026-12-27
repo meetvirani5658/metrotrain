@@ -1,0 +1,194 @@
+* {
+    list-style: none;
+    text-decoration: none;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo #image {
+    width: 70px;
+    height: 60px;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 30px;
+}
+
+.navbar ul li {
+    cursor: pointer;
+    color: black;
+}
+
+.navbar ul li a {
+    color: black;
+    font-size: larger;
+    transition: ease .1s;
+}
+
+.navbar ul li a:hover {
+    color: rgb(255, 0, 0);
+    padding-bottom: 10px;
+    border-bottom: 2px solid blue;
+}
+
+.navbar .dropdown {
+    cursor: pointer;
+    color: black;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    margin: 10px 10px;
+    border: 1px solid black;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px;
+}
+
+.dropdown-content a:hover {
+    background-color: black;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+a.active1 {
+    padding-bottom: 10px;
+    border-bottom: 2px solid red;
+}
+
+.login1 {
+    display: flex;
+    padding: 17px;
+    gap: 30px;
+}
+
+.login1 li a {
+    color: white;
+    font-size: large;
+    background-color: blue;
+    border-radius: 10px;
+    padding: 10px;
+    transition: all .1s;
+}
+
+.login1 li a:hover {
+    color: red;
+    padding-bottom: 10px;
+    background-color: transparent;
+    border-bottom: 2px solid blue;
+}
+
+.menu-icon {
+    display: none;
+}
+
+.main {
+    background-color: #fff;
+    max-width: 40%;
+    margin: auto;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.main .container {
+    margin-top: 7%;
+    padding: 50px;
+}
+
+h1 {
+    font-size: 40px;
+    margin-bottom: 1em;
+}
+
+label {
+    display: block;
+    margin: 10px 10px;
+}
+
+input {
+    width: 68%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+    border-bottom: 1.5px solid #4e3aff;
+    font-size: 1em;
+}
+
+button {
+    width: 20%;
+    margin-top: 4%;
+    padding: 10px;
+    background-color: #007bff;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+a #resendOtpBtn:disabled {
+    color: #ccc;
+    cursor: none;
+}
+
+#message {
+    margin-top: 10px;
+    color: red;
+}
+
+@media (max-width:920px) {
+    header {
+        height: 60px;
+        background-color: rgb(207, 42, 42);
+        width: 100%;
+    }
+
+    .navbar ul {
+        position: absolute;
+        top: 50px;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        overflow: hidden;
+        padding-right: 40px;
+        z-index: 1;
+        background: rgb(207, 42, 42);
+    }
+
+    .navbar ul li {
+        padding: 10px;
+    }
+
+    .navbar ul li a {
+        color: white;
+    }
+
+    .menu-icon {
+        margin-left: 100%;
+        position: absolute;
+        margin-top: 20px;
+        display: block;
+        color: aliceblue;
+    }
+
+    #menu {
+        transition: all .3s;
+    }
+
+    .login li a {
+        background-color: transparent;
+    }
+}
