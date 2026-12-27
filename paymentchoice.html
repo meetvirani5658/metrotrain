@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/paymentchoice.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="bootstrap/css/bootstrap-grid.min.css">
+    <link rel="stylesheet" href="css/shared.css">
+    <title>Payment Options | Surat Metro</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="images/logo.jpg" alt="" id="image">
+        </div>
+        <nav class="navbar">
+            <ul id="menu">
+                <li><a href="index.html" class="active1">Home</a></li>
+                <li class="dropdown">
+                    <a href="#">About Us <i class="fa-solid fa-caret-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="information.html">Information</a>
+                        <a href="AboutMission.html">Vision & Mission</a>
+                        <a href="Station.html">Station Details</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="#"> Booking <i class="fa-solid fa-caret-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="ticketbook.html"> Ticket Booking</a>
+                        <a href="trainschedule.html">Track Train</a>
+                    </div>
+                </li>
+                <li><a href="facilities.html">Facilities</a></li>
+                <li><a href="trainschedule.html">Train Schedule</a></li>
+                <li><a href="contactus.html"><i class="fa-solid fa-phone"></i> Contact Us</a></li>
+            </ul>
+        </nav>
+        <div class="login">
+            <li><a href="help.html"><i class="fa-solid fa-headset"></i> Help</a></li>
+            <li><a href="login.html"><i class="fa-solid fa-user"></i> Login</a></li>
+        </div>
+        <div class="menu-icon">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </header>
+
+    <div class="main">
+        <h1>Payment Method of <span>Surat Metro</span> </h1>
+    </div><br><br>
+
+    <div class="payment">
+        <input type="radio" name="salutation" value="Mr" id="Mr" onclick="show()">Credit Card
+        <input type="radio" name="salutation" value="Ms" id="Ms" onclick="show1()">Debit Card
+        <input type="radio" name="salutation" value="Mrs" id="Mrs" onclick="show2()">UPI<br><br><br>
+    </div>
+
+    <div class="payment-container">
+        <form id="form">
+            <div class="form-group">
+                <h1>Credit Card Payment</h1>
+                <label for="name">Cardholder Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" required>
+            </div>
+            <div class="form-group">
+                <label for="card-number">Card Number</label>
+                <input type="text" id="card-number" name="card-number" placeholder="1234 5678 9012 3456" required>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="expiry-date">Expiry Date</label>
+                    <input type="text" id="expiry-date" name="expiry-date" placeholder="MM/YY" required>
+                </div>
+                <div class="form-group">
+                    <label for="cvv">CVV</label>
+                    <input type="text" id="cvv" name="cvv" placeholder="123" required>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="amount">Amount</label>
+                <input type="number" id="amount" name="amount" placeholder="Enter amount" required>
+            </div>
+            <button type="submit">Pay Now</button>
+        </form>
+
+        <form id="form1">
+            <div class="form-group">
+                <h1>Debit Card Payment</h1>
+                <label for="name">Cardholder Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter CardHolder Name" required>
+            </div>
+            <div class="form-group">
+                <label for="card-number">Card Number</label>
+                <input type="text" id="card-number" name="card-number" placeholder="1234 5678 9012 3456" required>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="expiry-date">Expiry Date</label>
+                    <input type="text" id="expiry-date" name="expiry-date" placeholder="MM/YY" required>
+                </div>
+                <div class="form-group">
+                    <label for="cvv">CVV</label>
+                    <input type="text" id="cvv" name="cvv" placeholder="123" required>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="amount">Amount</label>
+                <input type="number" id="amount" name="amount" placeholder="Enter amount" required>
+            </div>
+            <button type="submit">Pay Now</button>
+        </form>
+    </div>
+
+    <div id="upi">
+        <div id="container">
+            <a href="trainschedule.html">
+                <div class="box" id="box">
+                    <h2><img src="images/gpay.png" alt=""></h2>
+                    <h3>Google Pay</h3>
+                </div>
+            </a>
+            <a href="">
+                <div class="box" id="box1">
+                    <h2><img src="images/phonepe.png" alt=""></h2>
+                    <h3>Phone Pe</h3>
+                </div>
+            </a>
+            <a href="">
+                <div class="box" id="box2">
+                    <h2><img src="images/paytm.png" alt=""></h2>
+                    <h3>Paytm</h3>
+                </div>
+            </a>
+        </div>
+    </div>
+
+    <!-- <button onclick="myfunction()">Dark</button> -->
+
+    <div class="footer-area">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-box about-widget">
+                        <h2 class="widget-title">About us</h2>
+                        <p>Best Facilities is in Surat Metro <br> Promise of security of passenger <br> </p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-box get-in-touch">
+                        <h2 class="widget-title">Get in Touch</h2>
+                        <ul>
+                            <li>Surat, Gujarat - 395006</li>
+                            <li>suratmetro.com</li>
+                            <li>+00 111 222 3333</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-box pages">
+                        <h2 class="widget-title">Pages</h2>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="AboutMission.html">About</a></li>
+                            <li><a href="ticketbook.html">Booking</a></li>
+                            <li><a href="employ.html">Employee</a></li>
+                            <li><a href="facilities.html">Facilities</a></li>
+                            <li><a href="privacypolicy.html">Privacy</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-box subscribe">
+                        <h2 class="widget-title">Subscribe</h2>
+                        <p>Subscribe to our mailing list to get the latest updates.</p>
+                        <form action="index.html">
+                            <input type="email" placeholder="Email">
+                            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- end footer -->
+
+    <!-- copyright -->
+    <div class="copyright">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 col-md-12">
+                    <p>
+                        Distributed By - <a href="#"> Montu, Mit, Yug, Dilshad</a>
+                    </p>
+                </div>
+                <div class="col-lg-6 text-right col-md-12">
+                    <div class="social-icons">
+                        <ul>
+                            <li><a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a></li>
+                            <li><a href="#" target="_blank"><i class="fab fa-twitter"></i></a></li>
+                            <li><a href="#" target="_blank"><i class="fab fa-instagram"></i></a></li>
+                            <li><a href="#" target="_blank"><i class="fab fa-linkedin"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="last">
+        <p>Copyright &copy; 2026 Surat Metro</p>
+    </div>
+
+    <script src="js/responsive.js"></script>
+    <script src="js/form.js"></script>
+    <script src="js/form1.js"></script>
+    <script src="js/formupi.js"></script>
+    <script src="js/dark.js"></script>
+</body>
+
+</html>

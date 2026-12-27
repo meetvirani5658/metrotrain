@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/trainschedule.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="bootstrap/css/bootstrap-grid.min.css">
+    <link rel="stylesheet" href="css/shared.css">
+    <title>Train Schedule | Surat Metro</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="images/logo.jpg" alt="" id="image">
+        </div>
+        <nav class="navbar">
+            <ul id="menu">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="#">About Us <i class="fa-solid fa-caret-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="information.html">Information</a>
+                        <a href="AboutMission.html">Vision & Mission</a>
+                        <a href="Station.html">Station Details</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="#"> Booking <i class="fa-solid fa-caret-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="ticketbook.html"> Ticket Booking</a>
+                        <a href="trainschedule.html">Track Train</a>
+                    </div>
+                </li>
+                <li><a href="facilities.html">Facilities</a></li>
+                <li><a href="trainschedule.html" class="active">Train Schedule</a></li>
+                <li><a href="contactus.html"><i class="fa-solid fa-phone"></i> Contact Us</a></li>
+            </ul>
+        </nav>
+        <div class="login">
+            <li><a href="help.html"><i class="fa-solid fa-headset"></i> Help</a></li>
+            <li><a href="login.html"><i class="fa-solid fa-user"></i> Login</a></li>
+        </div>
+        <div class="menu-icon">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </header>
+
+    <div class="main">
+        <h1>Schedule of <span>Surat Metro</span> </h1>
+    </div>
+
+    <div class="map">
+        <div style="width: 100%; overflow: hidden; height: 350px;">
+            <iframe
+                src="https://www.google.com/maps/d/u/1/embed?mid=1Y6fKVToAPLH-7duhefQ7shO1xS3CChs&amp;ehbc=2E312F&amp;noprof=1">
+            </iframe>
+        </div>
+    </div>
+
+    <section id="schedule">
+        <table>
+            <thead>
+                <tr>
+                    <th>Train Number</th>
+                    <th>Departure</th>
+                    <th>Arrival</th>
+                    <th>Station</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Schedule Rows will be inserted here by JavaScript -->
+            </tbody>
+        </table>
+    </section>
+
+    <div class="footer-area">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-box about-widget">
+                        <h2 class="widget-title">About us</h2>
+                        <p>Best Facilities is in Surat Metro <br> Promise of security of passenger <br> </p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-box get-in-touch">
+                        <h2 class="widget-title">Get in Touch</h2>
+                        <ul>
+                            <li>Surat, Gujarat - 395006</li>
+                            <li>suratmetro.com</li>
+                            <li>+00 111 222 3333</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-box pages">
+                        <h2 class="widget-title">Pages</h2>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="AboutMission.html">About</a></li>
+                            <li><a href="ticketbook.html">Booking</a></li>
+                            <li><a href="employ.html">Employee</a></li>
+                            <li><a href="facilities.html">Facilities</a></li>
+                            <li><a href="privacypolicy.html">Privacy</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-box subscribe">
+                        <h2 class="widget-title">Subscribe</h2>
+                        <p>Subscribe to our mailing list to get the latest updates.</p>
+                        <form action="index.html">
+                            <input type="email" placeholder="Email">
+                            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- end footer -->
+
+    <!-- copyright -->
+    <div class="copyright">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 col-md-12">
+                    <p>
+                        Distributed By - <a href="#"> Montu, Mit, Yug, Dilshad</a>
+                    </p>
+                </div>
+                <div class="col-lg-6 text-right col-md-12">
+                    <div class="social-icons">
+                        <ul>
+                            <li><a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a></li>
+                            <li><a href="#" target="_blank"><i class="fab fa-twitter"></i></a></li>
+                            <li><a href="#" target="_blank"><i class="fab fa-instagram"></i></a></li>
+                            <li><a href="#" target="_blank"><i class="fab fa-linkedin"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="last">
+        <p>Copyright &copy; 2026 Surat Metro</p>
+    </div>
+
+    <!-- ......................hedr footer.............................................. -->
+
+    <script src="js/responsive.js"></script>
+    
+    
+    <script src="js/trainschedule.js"></script>
+</body>
+
+</html>

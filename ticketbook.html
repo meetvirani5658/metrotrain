@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/ticketbook.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="bootstrap/css/bootstrap-grid.min.css">
+    <link rel="stylesheet" href="css/shared.css">
+    <title>Ticket Booking | Surat Metro</title>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="images/logo.jpg" alt="" id="image">
+        </div>
+        <nav class="navbar">
+            <ul id="menu">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="#">About Us <i class="fa-solid fa-caret-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="information.html">Information</a>
+                        <a href="AboutMission.html">Vision & Mission</a>
+                        <a href="Station.html">Station Details</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="#" class="active"> Booking <i class="fa-solid fa-caret-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="ticketbook.html"> Ticket Booking</a>
+                        <a href="trainschedule.html">Track Train</a>
+                    </div>
+                </li>
+                <li><a href="facilities.html">Facilities</a></li>
+                <li><a href="trainschedule.html">Train Schedule</a></li>
+                <li><a href="contactus.html"><i class="fa-solid fa-phone"></i> Contact Us</a></li>
+            </ul>
+        </nav>
+        <div class="login">
+            <li><a href="help.html"><i class="fa-solid fa-headset"></i> Help</a></li>
+            <li><a href="login.html"><i class="fa-solid fa-user"></i> Login</a></li>
+        </div>
+        <div class="menu-icon">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </header>
+
+    <h1>Surat Metro Ticket Booking</h1>
+
+    <form action="ticketbook.html" id="form">
+
+        <div class="form-group">
+            <label for="from">From Station:</label>
+            <p id="mess2"></p>
+            <select id="from" name="from" required>
+                <option disabled selected value=" ">Please Select</option>
+                <option value="Sarthana Nature Park">Sarthana Nature Park</option>
+                <option value="Varaccha Chopati Garden">Varaccha Chopati Garden</option>
+                <option value="Shri Swaminarayan Mandir Kalakunj">Shri Swaminarayan Mandir Kalakunj</option>
+                <option value="Kapodra">Kapodra</option>
+                <option value="Labheshwar Chowk">Labheshwar Chowk</option>
+                <option value="Central Warehouse">Central Warehouse</option>
+                <option value="Surat Railway Station">Surat Railway Station</option>
+                <option value="Maskati Hospital">Maskati Hospital</option>
+                <option value="Chowk Bazar">Chowk Bazar</option>
+                <option value="Gandhi Baug">Gandhi Baug</option>
+                <option value="Kadarsha Ni Nal">Kadarsha Ni Nal</option>
+                <option value="Majura Gate (interchange)">Majura Gate (interchange)</option>
+                <option value="Rupali Canal">Rupali Canal</option>
+                <option value="Althan Tenament">Althan Tenament</option>
+                <option value="Althan Gam">Althan Gam</option>
+                <option value="VIP Road">VIP Road</option>
+                <option value="Woman ITI">Woman ITI</option>
+                <option value="Bhimrad">Bhimrad</option>
+                <option value="Convention Center">Convention Center</option>
+                <option value="Dream City">Dream City</option>
+                <option value="Bhesan">Bhesan</option>
+                <option value="Botanical Garden">Botanical Garden</option>
+                <option value="Ugat Vaarigruh">Ugat Vaarigruh</option>
+                <option value="Palanpur Road">Palanpur Road</option>
+                <option value="LP Savani School">LP Savani School</option>
+                <option value="Performing Art Centre">Performing Art Centre</option>
+                <option value="Adajan Gam">Adajan Gam</option>
+                <option value="Aquarium">Aquarium</option>
+                <option value="Badri Narayan Temple">Badri Narayan Temple</option>
+                <option value="Athwa Chopati">Athwa Chopati</option>
+                <option value="Udhna Dawaja">Udhna Dawaja</option>
+                <option value="Kamela Darwaja">Kamela Darwaja</option>
+                <option value="Anjana Farm">Anjana Farm</option>
+                <option value="Model Town">Model Town</option>
+                <option value="Magob">Magob</option>
+                <option value="Bharat Cancer Hospital">Bharat Cancer Hospital</option>
+                <option value="Saroli">Saroli</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="to">To Station:</label>
+            <p id="mess3"></p>
+            <select id="to" name="to" required>
+                <option disabled selected value=" ">Please Select</option>
+                <option value="Sarthana Nature Park">Sarthana Nature Park</option>
+                <option value="Varaccha Chopati Garden">Varaccha Chopati Garden</option>
+                <option value="Shri Swaminarayan Mandir Kalakunj">Shri Swaminarayan Mandir Kalakunj</option>
+                <option value="Kapodra">Kapodra</option>
+                <option value="Labheshwar Chowk">Labheshwar Chowk</option>
+                <option value="Central Warehouse">Central Warehouse</option>
+                <option value="Surat Railway Station">Surat Railway Station</option>
+                <option value="Maskati Hospital">Maskati Hospital</option>
+                <option value="Chowk Bazar">Chowk Bazar</option>
+                <option value="Gandhi Baug">Gandhi Baug</option>
+                <option value="Kadarsha Ni Nal">Kadarsha Ni Nal</option>
+                <option value="Majura Gate (interchange)">Majura Gate (interchange)</option>
+                <option value="Rupali Canal">Rupali Canal</option>
+                <option value="Althan Tenament">Althan Tenament</option>
+                <option value="Althan Gam">Althan Gam</option>
+                <option value="VIP Road">VIP Road</option>
+                <option value="Woman ITI">Woman ITI</option>
+                <option value="Bhimrad">Bhimrad</option>
+                <option value="Convention Center">Convention Center</option>
+                <option value="Dream City">Dream City</option>
+                <option value="Bhesan">Bhesan</option>
+                <option value="Botanical Garden">Botanical Garden</option>
+                <option value="Ugat Vaarigruh">Ugat Vaarigruh</option>
+                <option value="Palanpur Road">Palanpur Road</option>
+                <option value="LP Savani School">LP Savani School</option>
+                <option value="Performing Art Centre">Performing Art Centre</option>
+                <option value="Adajan Gam">Adajan Gam</option>
+                <option value="Aquarium">Aquarium</option>
+                <option value="Badri Narayan Temple">Badri Narayan Temple</option>
+                <option value="Athwa Chopati">Athwa Chopati</option>
+                <option value="Udhna Dawaja">Udhna Dawaja</option>
+                <option value="Kamela Darwaja">Kamela Darwaja</option>
+                <option value="Anjana Farm">Anjana Farm</option>
+                <option value="Model Town">Model Town</option>
+                <option value="Magob">Magob</option>
+                <option value="Bharat Cancer Hospital">Bharat Cancer Hospital</option>
+                <option value="Saroli">Saroli</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="name">Name:</label>
+            <p id="mess"></p>
+            <input type="text" id="name" name="name" placeholder="Enter Your Name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email:</label>
+            <p id="mess1"></p>
+            <input type="email" id="email" name="email" placeholder="Enter Your Email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="passengers">Number of Passengers:</label>
+            <p id="mess4"></p>
+            <input type="number" id="passengers" name="passengers" min="1" placeholder="Enter no of passenger" required>
+        </div>
+
+        <div class="form-group">
+            <label for="date">Date:</label>
+            <p id="mess5"></p>
+            <input type="date" id="date" name="date" placeholder="Select date" required>
+        </div>
+
+        <button type="button" class="btn" onclick="bookTicket()">Book Ticket</button>
+    </form>
+    <div class="result" id="result" style="display: none;"></div>
+
+    <div class="footer-area">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-box about-widget">
+                        <h2 class="widget-title">About us</h2>
+                        <p>Best Facilities is in Surat Metro <br> Promise of security of passenger <br> </p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-box get-in-touch">
+                        <h2 class="widget-title">Get in Touch</h2>
+                        <ul>
+                            <li>Surat, Gujarat - 395006</li>
+                            <li>suratmetro.com</li>
+                            <li>+00 111 222 3333</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-box pages">
+                        <h2 class="widget-title">Pages</h2>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="AboutMission.html">About</a></li>
+                            <li><a href="ticketbook.html">Booking</a></li>
+                            <li><a href="employ.html">Employee</a></li>
+                            <li><a href="facilities.html">Facilities</a></li>
+                            <li><a href="privacypolicy.html">Privacy</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="footer-box subscribe">
+                        <h2 class="widget-title">Subscribe</h2>
+                        <p>Subscribe to our mailing list to get the latest updates.</p>
+                        <form action="index.html">
+                            <input type="email" placeholder="Email">
+                            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- end footer -->
+
+    <!-- copyright -->
+    <div class="copyright">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 col-md-12">
+                    <p>
+                        Distributed By - <a href="#"> Montu, Mit, Yug, Dilshad</a>
+                    </p>
+                </div>
+                <div class="col-lg-6 text-right col-md-12">
+                    <div class="social-icons">
+                        <ul>
+                            <li><a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a></li>
+                            <li><a href="#" target="_blank"><i class="fab fa-twitter"></i></a></li>
+                            <li><a href="#" target="_blank"><i class="fab fa-instagram"></i></a></li>
+                            <li><a href="#" target="_blank"><i class="fab fa-linkedin"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="last">
+        <p>Copyright &copy; 2026 Surat Metro</p>
+    </div>
+
+    <script src="js/responsive.js"></script>
+    <script src="js/ticketvalidat.js"></script>
+</body>
+
+</html>
